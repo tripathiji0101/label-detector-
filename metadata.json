@@ -1,0 +1,7 @@
+{
+  "name": "Label Lie Detector",
+  "description": "An advanced Food Safety Analysis AI that analyzes packaged food labels to detect hidden harmful ingredients, misleading claims, and provide a comprehensive safety risk score.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
